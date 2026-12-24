@@ -4,35 +4,25 @@
 
 # Hi, I'm Jitareena 👋
 
-### Computer Science Engineering | AI & Machine Learning
 
-I'm a Computer Science Engineering student interested in exploring technology, learning new skills, and building practical solutions to real-world problems.
+### 🛠️ Tech Stack
 
-### 💻 Areas of Interest
-- Artificial Intelligence & Machine Learning
-- Internet of Things (IoT)
-- Computer Vision
-- Hardware & Software Integration
-- Web Development
-- Open-Source Contributions
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 🤝 Collaboration
-I enjoy collaborating with others, experimenting with new technologies, and turning ideas into practical projects.
+### 🚀 Featured Projects
 
-### 🌱 Currently
-Exploring new technologies, strengthening my technical skills, and working on projects that combine creativity with problem-solving.
-
-### 📊 GitHub Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/JitareenaBD/JitareenaBD/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution graph"/>
-</p>
-
-### 🐠 Underwater World
-
-<p align="center">
-  <img src="./assets/fish-tank.gif" width="100%" alt="Animated underwater fish tank"/>
-</p>
+| Project | Focus |
+|---|---|
+| [Orbiora](https://github.com/JitareenaBD/Orbiora) | AI-powered project |
+| [TACS](https://github.com/JitareenaBD/TACS) | Hardware and software integration |
+| [TIRAMIC](https://github.com/JitareenaBD/TIRAMIC) | Smart water pipeline monitoring |
+| [Krishi-Eye](https://github.com/JitareenaBD/Krishi_Eye) | AI and agriculture |
 
 ### 💻 Off the Terminal
 
@@ -44,4 +34,6 @@ Exploring new technologies, strengthening my technical skills, and working on pr
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
+
+
 
