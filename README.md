@@ -1,11 +1,10 @@
 ﻿<p align="center">
   <img src="./assets/header.svg" width="100%" alt="Jitareena profile header"/>
 </p>
-
+<!--
 # Hi, I'm Jitareena 👋
-
 ### Computer Science Engineering | AI & Machine Learning
-
+-->
 I'm a Computer Science Engineering student interested in exploring technology, learning new skills, and building practical solutions to real-world problems.
 
 ### 💻 Areas of Interest
