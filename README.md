@@ -5,6 +5,23 @@
 # Hi, I'm Jitareena 👋
 
 
+### 💻 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Internet of Things (IoT)
+- Computer Vision
+- Hardware & Software Integration
+- Web Development
+- Open-Source Contributions
+
+### 🤝 Collaboration
+
+I enjoy collaborating with others, experimenting with new technologies, and turning ideas into practical projects.
+
+### 🌱 Currently
+
+Exploring new technologies, strengthening my technical skills, and working on projects that combine creativity with problem-solving.
+
 ### 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -34,6 +51,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
+
 
 
 
