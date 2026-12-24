@@ -25,7 +25,7 @@ Exploring new technologies, strengthening my technical skills, and working on pr
 ### 📊 GitHub Contributions
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution graph"/>
+  <img src="https://raw.githubusercontent.com/JitareenaBD/JitareenaBD/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution graph"/>
 </p>
 
 ### 🐠 Underwater World
@@ -44,3 +44,4 @@ Exploring new technologies, strengthening my technical skills, and working on pr
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
+
